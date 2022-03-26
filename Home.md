@@ -4,7 +4,8 @@ Here is a guide to all recipes in the game.
 Nether Compound
 Shown is warped fungus, but any of the below items work as ingredients:
 Nether Sprouts, Nether Wart, Nether Wart Block, Warped Wart Block,
- Twisting/Weeping Vines, Warped/Crimson Fungus, Warped/Crimson Roots, Shroomlight 
+Twisting/Weeping Vines, Warped/Crimson Fungus,
+Warped/Crimson Roots, Shroomlight 
 ![image](https://user-images.githubusercontent.com/90773155/160245303-2764dc88-1e22-4f2d-be54-df99d1790bd0.png)
 
 Fireproofing
