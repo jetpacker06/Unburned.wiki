@@ -14,6 +14,7 @@ Fireproofing
 ![image](https://user-images.githubusercontent.com/90773155/160245442-19147751-c0e5-4afc-9c12-3ff891af6620.png)
 
 Fireproof Blocks
+
 This is the universal pattern for all fireproof blocks.
 
 ![image](https://user-images.githubusercontent.com/90773155/160245464-c9696169-5275-4a05-887b-530c759a8c58.png)
