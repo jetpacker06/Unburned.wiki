@@ -19,6 +19,7 @@ This is the universal pattern for all fireproof blocks.
 ![image](https://user-images.githubusercontent.com/90773155/160245464-c9696169-5275-4a05-887b-530c759a8c58.png)
 
 Other useful recipes:
+
 Glass Bottle Recycling
 
 ![image](https://user-images.githubusercontent.com/90773155/160245482-cf046c84-de60-4dcb-ba2a-9d0584616b0d.png)
