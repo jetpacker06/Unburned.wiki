@@ -1,5 +1,5 @@
 Interested in being the first to fireproof your base?
-Here is a guide to all recipes in the game.
+Here is a guide to all recipes for the mod.
 
 Nether Compound
 Shown is warped fungus, but any of the below items work as ingredients:
