@@ -3,8 +3,7 @@ Here is a guide to all recipes for the mod.
 
 Nether Compound
 
-Shown is Nether Wart Block, but any of the below items work as ingredients:
-Nether Sprouts, Nether Wart, Nether Wart Block, Warped Wart Block,
+Shown is Nether Wart Block, but any of these items work as ingredients: Nether Sprouts, Nether Wart, Nether Wart Block, Warped Wart Block,
 Twisting/Weeping Vines, Warped/Crimson Fungus,
 Warped/Crimson Roots, Shroomlight 
 
