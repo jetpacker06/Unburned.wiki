@@ -2,7 +2,8 @@ Interested in being the first to fireproof your base?
 Here is a guide to all recipes for the mod.
 
 Nether Compound
-Shown is warped fungus, but any of the below items work as ingredients:
+
+Shown is Nether Wart Block, but any of the below items work as ingredients:
 Nether Sprouts, Nether Wart, Nether Wart Block, Warped Wart Block,
 Twisting/Weeping Vines, Warped/Crimson Fungus,
 Warped/Crimson Roots, Shroomlight 
